@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f1e8">
+  <meta name="description" content="Halfway is a quiet photo journal of twenty-three everyday moments — rain, city lights, mist and small things along the way.">
+  <title>Halfway — A slower look at everyday life</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="assets/photos/md/02.webp" fetchpriority="high">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+
+  <!-- seo:start -->
+  <link rel="canonical" href="https://beau-beau-hhh.github.io/halfway-photo-journal/">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Halfway">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Halfway — A slower look at everyday life">
+  <meta property="og:description" content="A quiet photo journal of twenty-three everyday moments — rain, city lights, mist and small things along the way.">
+  <meta property="og:url" content="https://beau-beau-hhh.github.io/halfway-photo-journal/">
+  <meta property="og:image" content="https://beau-beau-hhh.github.io/halfway-photo-journal/assets/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Halfway — A slower look at everyday life, beside a rainy night road.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Halfway — A slower look at everyday life">
+  <meta name="twitter:description" content="A quiet photo journal of twenty-three everyday moments — rain, city lights, mist and small things along the way.">
+  <meta name="twitter:image" content="https://beau-beau-hhh.github.io/halfway-photo-journal/assets/og-cover.jpg">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Halfway","alternateName":"Halfway — A Photo Journal","url":"https://beau-beau-hhh.github.io/halfway-photo-journal/","description":"A quiet photo journal of twenty-three everyday moments — rain, city lights, mist and small things along the way.","inLanguage":"en","image":"https://beau-beau-hhh.github.io/halfway-photo-journal/assets/og-cover.jpg"}</script>
+  <!-- seo:end -->
+</head>
+<body id="top">
+  <a class="skip-link" href="#collection">Skip to the collection</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="site-header__inner">
+      <a class="brand" href="#top" aria-label="Halfway — back to top">Halfway<span class="dot">.</span></a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#collection">Collection</a>
+        <a class="nav__note" href="#note">Note</a>
+        <button class="nav__random" id="randomTop" type="button">Random <span aria-hidden="true">↗</span></button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow">A photo journal <span>·</span> Vol. 01</p>
+          <h1 id="heroTitle">A slower look<br>at <em>everyday</em> life<span class="dot">.</span></h1>
+          <p class="hero__lead">Twenty-three photographs collected while walking — through rain, city lights, mist and small ordinary wonders.</p>
+          <div class="hero__actions">
+            <a class="text-link" href="#collection">View the collection <span aria-hidden="true">↓</span></a>
+            <button class="text-link" id="randomHero" type="button">Random frame <span aria-hidden="true">↗</span></button>
+          </div>
+          <p class="hero__meta"><span>23 photographs</span><span>Night / Vista / Detail</span></p>
+        </div>
+
+        <figure class="hero__figure">
+          <img src="assets/photos/md/02.webp"
+               srcset="assets/photos/sm/02.webp 562w, assets/photos/md/02.webp 956w"
+               sizes="(max-width: 900px) 92vw, 32vw"
+               width="1280" height="2275" fetchpriority="high" decoding="async"
+               alt="A rain-wet residential road at night, reflecting tower lights and trees.">
+          <figcaption><span>02</span> After the Rain</figcaption>
+        </figure>
+      </div>
+      <div class="container hero__foot" aria-hidden="true">
+        <span>Scroll to wander</span>
+        <span>Halfway — A photo journal</span>
+      </div>
+    </section>
+
+    <section class="collection" id="collection" aria-labelledby="collectionTitle">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="kicker"><span>01</span> Collection</p>
+            <h2 id="collectionTitle">Small things,<br>along the way.</h2>
+          </div>
+          <p class="section-head__note">No grand destinations. Just rain, city lights, mist and the small things that made me stop.</p>
+        </div>
+
+        <div class="filter-bar reveal">
+          <div class="filters" role="group" aria-label="Filter photographs by theme">
+            <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">All<sup>23</sup></button>
+            <button class="filter" type="button" data-filter="night" aria-pressed="false">Night<sup>9</sup></button>
+            <button class="filter" type="button" data-filter="vista" aria-pressed="false">Vista<sup>7</sup></button>
+            <button class="filter" type="button" data-filter="detail" aria-pressed="false">Detail<sup>7</sup></button>
+          </div>
+          <p class="filter-count" id="filterCount" aria-live="polite">23 photographs</p>
+        </div>
+
+        <div class="gallery" id="gallery"></div>
+        <noscript><p class="no-js">Please enable JavaScript and refresh to browse the collection.</p></noscript>
+      </div>
+    </section>
+
+    <section class="note" id="note" aria-labelledby="noteTitle">
+      <div class="container note__inner reveal">
+        <p class="kicker"><span>02</span> A note</p>
+        <h2 class="note__quote" id="noteTitle">“None of these were planned.<br>I just happened to be looking.”</h2>
+        <p class="note__body">Rainy days, foggy evenings, the hour before dark; the city, the hills, the most ordinary street corners. Twenty-three moments, for anyone who still likes to take the long way home.</p>
+        <div class="note__foot">
+          <span class="note__sign">Halfway — notes from the road</span>
+          <button class="text-link" id="randomNote" type="button">Another random frame <span aria-hidden="true">↗</span></button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <a class="footer__brand" href="#top" aria-label="Halfway — back to top">Halfway<span class="dot">.</span></a>
+      <p class="footer__line">A slower look at everyday life.</p>
+      <button class="to-top" id="backTop" type="button">Back to top <span aria-hidden="true">↑</span></button>
+    </div>
+    <div class="container footer__bottom">
+      <span>© 2026 Halfway</span>
+      <span>23 photographs · A photo journal</span>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lbTitle">
+    <div class="lightbox__stage">
+      <div class="lightbox__figure" id="lbFigure">
+        <div class="lightbox__canvas" id="lbCanvas">
+          <img id="lbImage" width="1280" height="2275" alt="" draggable="false">
+        </div>
+        <div class="lightbox__nav">
+          <button class="lightbox__arrow" id="lbPrev" type="button" aria-label="Previous photograph"><span aria-hidden="true">←</span> Previous</button>
+          <span class="lightbox__counter" aria-label="Photograph number"><span id="lbPos">01</span><span class="lightbox__slash">/</span><span id="lbTotal">23</span></span>
+          <button class="lightbox__arrow" id="lbNext" type="button" aria-label="Next photograph">Next <span aria-hidden="true">→</span></button>
+        </div>
+      </div>
+      <aside class="lightbox__panel">
+        <div class="lightbox__top">
+          <span class="lightbox__brand">Halfway<span class="dot">.</span></span>
+          <button class="lightbox__close" id="lbClose" type="button" aria-label="Close photo viewer"><span>Close</span><span class="lightbox__close-x" aria-hidden="true">✕</span></button>
+        </div>
+        <div class="lightbox__content">
+          <p class="lightbox__cat" id="lbCat">Night</p>
+          <h2 class="lightbox__title" id="lbTitle">After the Rain</h2>
+          <p class="lightbox__desc" id="lbDesc"></p>
+        </div>
+        <div class="lightbox__foot">
+          <div class="lightbox__progress" aria-hidden="true"><span id="lbProgress"></span></div>
+          <p class="lightbox__hint"><kbd>←</kbd><kbd>→</kbd> browse <span>·</span> <kbd>Esc</kbd> close</p>
+        </div>
+      </aside>
+    </div>
+  </dialog>
+
+  <script src="assets/photos-data.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://beau-beau-hhh.github.io/halfway-photo-journal/sitemap.xml
